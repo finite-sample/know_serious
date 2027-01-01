@@ -158,11 +158,11 @@ Original materials retain their existing rights.
 
 ## 🔗 Adjacent Repositories
 
-- [finite-sample/know_motivated](https://github.com/finite-sample/know_motivated) — Replication materials for Motivated Responding in Studies of Factual Learning \(Political Behavior 2018\)
-- [finite-sample/total_error](https://github.com/finite-sample/total_error) — total error
-- [finite-sample/benchmarking-benchmarks](https://github.com/finite-sample/benchmarking-benchmarks) — Benchmarking Benchmarks
+- [finite-sample/know_motivated](https://github.com/finite-sample/know_motivated) — Replication materials for "Motivated Responding in Studies of Factual Learning" \(Political Behavior, 2018\)
 - [finite-sample/know_hidden](https://github.com/finite-sample/know_hidden) — Mis-measuring Political Knowledge? Do People Know More—or Even Less—about Politics than Commonly Thought?
-- [finite-sample/know_gains](https://github.com/finite-sample/know_gains) — Measuring Learning in Informative Processes \(Luskin, Helfer, Sood\)
+- [finite-sample/know_pgap_cues](https://github.com/finite-sample/know_pgap_cues) — Partisan cues and evaluations of the same economic information \(Roush and Sood\)
+- [finite-sample/know_pgap_format](https://github.com/finite-sample/know_pgap_format) — Replication materials for "A Measurement Gap? Effect of Survey Instrument and Scoring on the Partisan Knowledge Gap" \(Public Opinion Quarterly, 2025\)
+- [finite-sample/know_casablanca](https://github.com/finite-sample/know_casablanca) — The Waters of Casablanca: On Political Misinformation \(Luskin and Sood\). Data, code, and manuscript.
 
 _Powered by [Adjacent](https://github.com/gojiplus/adjacent)_
 
